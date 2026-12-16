@@ -1,0 +1,13 @@
+event_id,student_id,event_type,department,event_time
+1,S101,check-in,Computer Science,2026-11-10T07:55:00Z
+2,S204,check-in,Mathematics,2026-11-10T08:20:00Z
+3,S101,open-course,Computer Science,2026-11-10T08:05:00Z
+4,S305,check-in,Physics,2026-11-10T08:10:00Z
+5,S411,check-in,Computer Science,2026-11-10T08:22:00Z
+6,S204,check-in,Mathematics,2026-11-10T08:30:00Z
+7,S512,check-in,Physics,2026-11-10T08:12:00Z
+8,S610,library-entry,Mathematics,2026-11-10T09:05:00Z
+9,S711,check-in,Physics,2026-11-10T07:50:00Z
+10,S812,open-course,Computer Science,2026-11-10T09:15:00Z
+11,S913,check-in,Computer Science,2026-11-10T08:14:00Z
+12,S204,check-in,Mathematics,2026-11-10T08:40:00Z

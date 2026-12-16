@@ -1,0 +1,5 @@
+Hadoop makes big data processing scalable
+MapReduce processes data in parallel
+Hadoop stores data in HDFS
+MapReduce uses mapper and reducer tasks
+Data locality reduces network transfer

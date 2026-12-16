@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Hadoop logs and temporary files
+logs/
+*.log
+*.tmp
+*.crc
+_SUCCESS
+
+# Large generated data (regenerate with src/generate_campus_events.py)
+data/campus_events_large.csv
+
+# Large generated Hadoop outputs copied locally
+output/*-large*/
+
+# Credentials
+.env
+*.keytab
+
+# Console logs of the Hadoop runs (used to fill report.md, not submitted)
+output/run-logs/

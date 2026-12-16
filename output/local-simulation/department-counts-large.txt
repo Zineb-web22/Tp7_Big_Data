@@ -1,0 +1,5 @@
+Biology	1337
+Chemistry	1463
+Computer Science	1425
+Mathematics	1403
+Physics	1328
